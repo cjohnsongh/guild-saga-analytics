@@ -1,22 +1,34 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "0c7fcbb2d89a5243bc487dbe193e9cd831801ad77562eaeb44f18943e09c2cc2",
+    "data/state/checkpoints.json": "5f33cfc897a21e988e34562b8ac71e21a08e5a78fdff1dd6903f2a5566acd1a6",
     "data/state/hero_deltas.csv": "f6c1ac91b4272bc0ba37fe1329a6843e6a176423036c9d2caba84e7c9ecec9de",
     "data/state/hero_event_cursors.csv": "046fa4050fa18890aafabadc64f80eafcc015cac4b237f047c70d3a4b99ab410",
     "data/state/market_live_sales.csv": "cc77f6dbcc8c6659e80b869a2f45e6e75f6a1b7c4e84c49da28601dd6060050e",
-    "data/state/webhook_processed_events.csv": "b3c6bb2dd39a359cb9b0180284ab670f2e7d631227e702b58f718e83442ed34d"
+    "data/state/webhook_processed_events.csv": "5f73c436dc1641e4694322bfca04087fa57130af6d0bd53e38a847175f9cbccc"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "578d4f1e20678982d16e61716351f04e0ac67ba58e5ee991d8c8a48e71544d45",
+    "site/public/data/hero-state.json": "ace64507e5823b39d155b8d5ed0b9af1d6324799bcaf284ce5fdd9a791b770ac",
     "site/public/data/market-history.json": "1722b4cc527ad8fd4982272a21de491319383d505c3255995a56f377bbda28b6",
     "site/public/data/summary.json": "9edb68b337b33248caa41edcb96cb4326db9acb08bfe388b0f511b560f717227"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 13,
   "signatures": [
-    "5SppZMMXda5bTH74CKvzPCryrxySeTdhixz5xZGxn28LyJcKhugQ2keyf4LgcBp2MEMKZwhGx85FA1iT5RLPZY79"
+    "2SBbby5KgPRs1bDuoUYEmEMj7WTNCTC1ZpKQ4dCwHcWjNNuhWbJuF6eM8MYubKjNrp7WuAJUs61MhMps6Kyfef3G",
+    "59EFP7THpEJ2zwwTfRau2F7vAKf3mYnJ1anRx5EM8hVFGq5nWPBWNJ7SVh8NBecCYN1Mpj4wFpsUi6o1WSayEg87",
+    "A9Gajhee6VrTzcBVCiJ3mo6x21Ja7Xb3bHaYu9rENX4wcbLucqiSqXeSDxDZEiEqLWFZxApzFcqxLF3AtfputWx",
+    "2mU794Wvn3ftvczyDT2FBpXoaiZyBbjJXREmPfARRvHQjBZX3jJDmgpmjkje9rb7DnGwupggisHhQr3jULW1n1CY",
+    "4tQQzMeW3hUw3hZkmsTnDoaagPPtDqXH87ryJ8eUSLkZFD8BrPhUhh3sGhe3vwesdYurLLH9oDzhTYmkHwBc3GfF",
+    "VsJ7gyUuZzU7o7ur85KcZMtuh8aKqUKrvPnKStGHuDF6S6RAbBCrnaKPdemcd6LYkdUoP4n9zNzTpbUqSM6hRwV",
+    "42qZdGXP8FarAs2fD11f3c7Z9LyPYuhh9L8aZJe3gFuScEui1669NgUoVmWfvfMwbqRvZ4XBvtr4CsDCiTS25Ao6",
+    "2v1TzJJ6hKf8YVU5ibtqh7QD3EuXiJWMAkSEqSX6pz35KwwFoSM8HcbZPLFGrvAqKUbHw5LdgriuHjHWs7ao9pvr",
+    "246zTm92EfNcRupNtAkhKsaBAeLAJHDweyRdkRqyFPxeGBR7cPo22gsfu5SdyZXqhs3DvJVVzUYktKenuFFymf1P",
+    "4D8L69m2hB63PfapBC7MP7kTEFWtjBSXuWzwEbHxpZdydYScYxP4nWomkKEvq2q3VUiQJXmQy1UN8NeVP5dotdMV",
+    "47ry46j7AqAuW497wh99KFrF359uGuLmToovHfnzTLUwwrdHk3iGzjFyJ58wqerVJGUgmSUKRh8eqCsBeMjcG2Gx",
+    "2aKqLmo4fPpPqRH3yjcrM3Rn1FGpkH2gAd1hyhhoFRpNCS1W53vT2hefVtqM6K9Q9D1Ro5iH1MP4kqXpTCX2WSLQ",
+    "57ir3qpxDa5Amd6UUFwDxsy6zGo1sMdr44uLu17wwnBAZNPeHyPhVrdy78vjEcarQr9jQ5bYiQ2osDBQAHgivbLw"
   ],
-  "snapshot_received_at": "2026-11-30T01:30:39.784Z"
+  "snapshot_received_at": "2026-11-30T02:30:39.495Z"
 }
