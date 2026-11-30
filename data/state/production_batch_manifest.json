@@ -1,22 +1,24 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "6e52978d3932ca8679311a5b794e1c4a0c6a4a82a6d272dff5761133124f1c00",
+    "data/state/checkpoints.json": "0cd187a93349d2fe9675e42426a423166751a11b52d8e3f28f6bbc2b379573a6",
     "data/state/hero_deltas.csv": "f6c1ac91b4272bc0ba37fe1329a6843e6a176423036c9d2caba84e7c9ecec9de",
     "data/state/hero_event_cursors.csv": "046fa4050fa18890aafabadc64f80eafcc015cac4b237f047c70d3a4b99ab410",
     "data/state/market_live_sales.csv": "cc77f6dbcc8c6659e80b869a2f45e6e75f6a1b7c4e84c49da28601dd6060050e",
-    "data/state/webhook_processed_events.csv": "14244c13944d02a2830069b0928c3fc6a7f8de88e309c6b2c8f49e49fecf476a"
+    "data/state/webhook_processed_events.csv": "fd6cd2708a54dd33998f1e22f2715fade2f11f257a30215b333eaf67d7416b0f"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "d334638c4db7c10978cc4dc260c6b8f8c48a80c95f4bfb649b2af8bb5fa72752",
-    "site/public/data/market-history.json": "6a58615fe9a8d7508037b9ee9afd2d8edf231450171f69d99cf85f42ea3a828b",
+    "site/public/data/hero-state.json": "522e2bd0f04acd600ccac48ed12f7c5b19fb76179d780ade198ca779bc0438f4",
+    "site/public/data/market-history.json": "1722b4cc527ad8fd4982272a21de491319383d505c3255995a56f377bbda28b6",
     "site/public/data/summary.json": "9edb68b337b33248caa41edcb96cb4326db9acb08bfe388b0f511b560f717227"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 3,
   "signatures": [
-    "5uk55eHrqCFUMEndzJHvNsTNXHBDiyfRpVrjEH1wSPc3BvisT8wQzvjV2MJeAxtYridRXriXXsZdQRYtBUAwd1Co"
+    "4iVM1nJU8PyAhz5PPEEnWfYAuB6PHvNCe484TCfacaw2vNGBNcvCVDTBpg77c54ZKiCJmq2BXXJojoYUj9vueLF7",
+    "cycsYtn8L6J3du7V5davSwXBXSLrgQNVB3sr2mH14CHPKx8sZDmDaSDZDi1yc426oZz7TwMwUQLFh9qwvuXkP3h",
+    "3wPMzvXbgQ7Yg4KjXmrzApf77xGfTy4dMQnHkJiGaL8XFd2aPPiFnRoKATAwnk5MRZMp57NuWg446hVF9c6KtHHi"
   ],
-  "snapshot_received_at": "2026-11-29T23:30:44.316Z"
+  "snapshot_received_at": "2026-11-30T00:30:37.438Z"
 }
