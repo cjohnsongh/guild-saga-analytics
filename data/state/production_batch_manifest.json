@@ -1,23 +1,24 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "cc3c08450de3b96dbd650232e93ecf03abaa9b02d8ef83781cae8427a7535f11",
+    "data/state/checkpoints.json": "c99dc738a5c1e7009bb97fd2a7b6fb94e8cf75dc328fb70b5ccfc6cdaebab528",
     "data/state/hero_deltas.csv": "e13440395a41a9a9a2ae9b8b72f87bc6da84977b1c51954d91450d7d86c9883f",
     "data/state/hero_event_cursors.csv": "046fa4050fa18890aafabadc64f80eafcc015cac4b237f047c70d3a4b99ab410",
     "data/state/market_live_sales.csv": "cc77f6dbcc8c6659e80b869a2f45e6e75f6a1b7c4e84c49da28601dd6060050e",
-    "data/state/webhook_processed_events.csv": "95044b8e47d1e0fb4a0d9819f9e3ddc3e2ba162cec42c8ba7713e3b9dbf3d78e"
+    "data/state/webhook_processed_events.csv": "5599354c590a4a626d3a4c58933cd28f2522e9fe30e6ae1290e3f308cd13137e"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "239564e70759644142ae6ee6c22776241d13cd8c9e94926cdbccd415bc3d4886",
-    "site/public/data/market-history.json": "87bb05edc27f8055250e09c57a7b4eaf9b5e9b83b6fa140c9ef6273bfc0867d6",
+    "site/public/data/hero-state.json": "98ecb8258154e6d498c94c698969668d02724c9eb29b71d35e5bd64c17bcac3d",
+    "site/public/data/market-history.json": "324b600e368bb1ef5b2b2f883cb147c525d2c18358f833ca643f4f2c3219f31c",
     "site/public/data/summary.json": "d47c7f75cd405fe3108fa55272147dcd203d37e251db3aa99f40ff787532f1ee"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 2,
+  "signature_count": 3,
   "signatures": [
-    "4YY2awMXi4dnhdGkwWdvVpBkeqo9tVfcHLLNCZu1cbUogGp6aTGpF1CxiqCiiUmmGeKH3xsSGKYHSHdNT4UbqbJX",
-    "2BeGJjbgB8WMUvVVF8phbNTAwQLhtf3FHEjJJNY6KGyXb5ALUmdai2ieLSvQaQmwfivBSvdbcxWr5L9Y3i24Qo9M"
+    "4aGZke2WSurrysWusbeoU4rvgVJU8LnvjVwvoXKyhkPw7XNEVbBcmNtZKoDNULsW84upnsm5U9JDwQYfeba4vKBh",
+    "3tjcxs75UrokbMesCQKc6sUiB5gY8U3Xn8fKxfsPFL5qaDxrwtVZCug8RVyYqifNpdhssBXpQkzxdSLb8YgK2Do7",
+    "34MW5qCMQgXthaBkzz48TKpBp9Mg7frXxzKm2b5ZYHbJXQwU6skCkQfNCb2TPTANJ3zvEoYeb54fQZTz9SBLWP8f"
   ],
-  "snapshot_received_at": "2026-12-01T23:00:43.032Z"
+  "snapshot_received_at": "2026-12-02T00:00:47.159Z"
 }
