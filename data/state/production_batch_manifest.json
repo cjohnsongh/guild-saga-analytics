@@ -1,27 +1,46 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "31c45d05120f167037e7a80fbb201b944e065e9f0f9a58e068cf13e157fbd722",
+    "data/state/checkpoints.json": "6107fbcd38529a97f99b53e778953bdb0c3447d198341bc6d6832229841dcad7",
     "data/state/hero_deltas.csv": "41454fd60f6287d054be656750b3fa5bff1dbda9db22fe10788cbe40d979f5ac",
     "data/state/hero_event_cursors.csv": "046fa4050fa18890aafabadc64f80eafcc015cac4b237f047c70d3a4b99ab410",
     "data/state/market_live_sales.csv": "cc77f6dbcc8c6659e80b869a2f45e6e75f6a1b7c4e84c49da28601dd6060050e",
-    "data/state/webhook_processed_events.csv": "8b11e1d08168085c30d06c959d928cc93a2ba01a10655c214f6279bdf0dbf865"
+    "data/state/webhook_processed_events.csv": "a89b5443123eb129effd6f3a6f2dcf3f117433ae9cab347533cb0fd543988d3a"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "f1f9490567e397ed67d3527314723152adb4d8a0daa6fca107d40c94618a1b6e",
+    "site/public/data/hero-state.json": "994e3cf6c62b63960bc1274c0346848feca6e0f6f28c2a584cde459860771e6a",
     "site/public/data/market-history.json": "e1a4d88346034de2a0dae5f06af12f90469325c578225d2e6b14299420e06f20",
     "site/public/data/summary.json": "d47c7f75cd405fe3108fa55272147dcd203d37e251db3aa99f40ff787532f1ee"
   },
   "reducer_counts": {
-    "QUEST_HERO_UPDATES": 62,
-    "WORLD_QUEST_RESTART": 1
+    "FAILED_TX": 11
   },
   "schema_version": 1,
-  "signature_count": 3,
+  "signature_count": 23,
   "signatures": [
-    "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"
+    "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"
   ],
-  "snapshot_received_at": "2026-12-03T22:01:06.561Z"
+  "snapshot_received_at": "2026-12-03T22:31:00.794Z"
 }
