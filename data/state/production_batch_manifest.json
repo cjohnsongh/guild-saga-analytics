@@ -1,25 +1,22 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "d8f7d75c419d7a00cf5a514d54a758131fbfdf78552df65ed343323bf73d71b7",
+    "data/state/checkpoints.json": "a125c1823bc33bd43253d8663c1c51da86ca6469b5ad025445284de263e80282",
     "data/state/hero_deltas.csv": "41454fd60f6287d054be656750b3fa5bff1dbda9db22fe10788cbe40d979f5ac",
     "data/state/hero_event_cursors.csv": "046fa4050fa18890aafabadc64f80eafcc015cac4b237f047c70d3a4b99ab410",
     "data/state/market_live_sales.csv": "cc77f6dbcc8c6659e80b869a2f45e6e75f6a1b7c4e84c49da28601dd6060050e",
-    "data/state/webhook_processed_events.csv": "391232bbd870622d7068cdb6297adfcc4d70ebfcbe5573d38830a007aa2bf3e7"
+    "data/state/webhook_processed_events.csv": "6a2b2dfc05f032ff4eff7d272cd1a730b8757719cc2c21b09d08a6a84b4752c3"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "0032b7319d547816ef1bbb4d3044f8dbcdf88bb9014bb4c09962dd6b0450da7e",
+    "site/public/data/hero-state.json": "f2995e97f6b11581eed7deec33ed1357682cbbdc8fc112789b9dc761f843356f",
     "site/public/data/market-history.json": "d4328d09dcb218efdd4d901daf4dfd0d5a45de65a6ec0b11c82813983da9831d",
     "site/public/data/summary.json": "d47c7f75cd405fe3108fa55272147dcd203d37e251db3aa99f40ff787532f1ee"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 4,
+  "signature_count": 1,
   "signatures": [
-    "3AyD2WjSDREqCAURY8buEhtuoQBptr1PYJmaFWwheFyyPqfc456c5TfsTKoK15vivQKpjUR76Le5mccGrShGyKPT",
-    "5rLNXqXD1kGLUMNM4SvGqpgKPNVfWLCWu1cDCnrGHpvrhcB8kijTZmu8AmJbEYTpkR9H92iH23H9Kz6pREgHYBvX",
-    "2jtEEaxVaEz2YzNB1hVeuvXNQjYhVDFMc984LZ53uygGM7D7byoBj3x85maiCzo1QoSSgFzaXdXHkE3tRfnDrHSN",
-    "2s26t9fQ4AEwuJi3r1c4C2Qq2d6KnCVNkeEYoMj3NJXFVCGMm6YxgzKd8wzuMi5JsnBo2LWKb5wB7sfLQNo6TVdC"
+    "4S5rZmB4UrCk5Z4Z1pSoKtmnVaB4X3Vv6ns1WZh774DrvqmrgEKsEcg1wvkHBTo4e1L4mZxqXLSibaQeqvYbgdvY"
   ],
-  "snapshot_received_at": "2026-12-04T04:00:53.983Z"
+  "snapshot_received_at": "2026-12-04T06:30:55.495Z"
 }
