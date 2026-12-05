@@ -1,9 +1,9 @@
 {
   "cutover_date": "2026-08-26",
-  "hero_state_checkpoint": "2026-12-05T15:31:02.733Z",
+  "hero_state_checkpoint": "2026-12-05T17:31:03.222Z",
   "market_checkpoint_date": "2026-12-05",
   "floor_checkpoint_date": "2026-12-04",
   "notes": "Independent production state. Hero and market domains are reduced from the durable Helius raw-webhook D1 inbox. hero_state_checkpoint and webhook_inbox_checkpoint are received-through watermarks; late chain events remain eligible for later idempotent processing. Floor/listings retains its independent checkpoint.",
-  "market_checkpoint_utc": "2026-12-05T15:31:02.733Z",
-  "webhook_inbox_checkpoint": "2026-12-05T15:31:02.733Z"
+  "market_checkpoint_utc": "2026-12-05T17:31:03.222Z",
+  "webhook_inbox_checkpoint": "2026-12-05T17:31:03.222Z"
 }

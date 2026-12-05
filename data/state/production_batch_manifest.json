@@ -1,23 +1,25 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "c457d23da935b5a627438878358ed7a37ea9b07b598ba07bd8032b25e4674359",
-    "data/state/hero_deltas.csv": "e74704baeb21c313b839d1e7a4d767554d9002e30a5f55a7c28b2970d7d6b26f",
+    "data/state/checkpoints.json": "4d95e7d64d43ba402e0f871fa5971e973f842af28d0c68d1b8d720b3a1d4a2ec",
+    "data/state/hero_deltas.csv": "c4d1c3b34a669e5f21262f5d08b12ea6dad489281af1d34748df40f579e41bf4",
     "data/state/hero_event_cursors.csv": "789c8257b75980c48c5bee0919b0277721c13773f75fccf60213aa567e73ca04",
     "data/state/market_live_sales.csv": "adf4d3bc8083b9b4d3450abf65cc5994a833a97062f20b62a099a8b212b0dd42",
-    "data/state/webhook_processed_events.csv": "c9f76fb6a8660a517ae354c608e87a171dfe31fcb2eab3c67a7675a28451c64e"
+    "data/state/webhook_processed_events.csv": "236dd0fce977b78d4c54281d5badbd8f377108c435aaa22d5216c020b9496b45"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "f77c73d5e2d56824b6b4a934d4ee2d305479b75796867d6eb78ef3319878611d",
+    "site/public/data/hero-state.json": "49a9ab59167a642d27caaff3e10d4b596230a1a2e9309952d68b3cc3ad952a78",
     "site/public/data/market-history.json": "da026e009b918d5d5a3fbb6f76618f20175c1bee228a7d3dc8ce5589ff392860",
     "site/public/data/summary.json": "d22d443dd12126185b6eddb6796733de4bbac08201414a1a93c1f9c7c03343bd"
   },
-  "reducer_counts": {},
+  "reducer_counts": {
+    "QUEST_HERO_UPDATES": 360,
+    "WORLD_QUEST_RESTART": 1
+  },
   "schema_version": 1,
-  "signature_count": 2,
+  "signature_count": 1,
   "signatures": [
-    "5vSyPAoaH5JEYUtRS496MWksyRMj9Fui2N6CLKpJXVpNNe14sYf1V3jwioBSDbmrh2MidKe8LzuhwEgXH4YNtyb5",
-    "5erPurrMVPyw5QPBx2Ge9uh4isKbxFd72MAwPtmApsnwwzVedkfdajqZ8G9gUM6SgUJBcbr2wbqpUVb2aMzmmQ1B"
+    "2Qa7DGAmQLW3jNZfNxoVuYzNTc8ivgG3cnj3R2nrqZK8hMMdycUeRGHa1LB4LqTCz9yYXUnwujVBGGojyfzct6Xz"
   ],
-  "snapshot_received_at": "2026-12-05T15:31:02.733Z"
+  "snapshot_received_at": "2026-12-05T17:31:03.222Z"
 }
