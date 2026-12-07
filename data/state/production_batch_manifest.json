@@ -1,25 +1,24 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "d826d9c7421c30fa8db6be4e91c39e7a1a1da891b2118157b757a84852419ca2",
+    "data/state/checkpoints.json": "4fbec0c470933516d2b6e4db92939acd8516c6bb9810528ebced2071ae9ce4ce",
     "data/state/hero_deltas.csv": "c71f130e836e7c512023b9e1d1a416552703f7ab3d970465010613f91afb5b27",
     "data/state/hero_event_cursors.csv": "789c8257b75980c48c5bee0919b0277721c13773f75fccf60213aa567e73ca04",
     "data/state/market_live_sales.csv": "adf4d3bc8083b9b4d3450abf65cc5994a833a97062f20b62a099a8b212b0dd42",
-    "data/state/webhook_processed_events.csv": "da4cb0764481b71ea9ad42c0246bdbd396457de5fbaedd32c6108ef4c6176739"
+    "data/state/webhook_processed_events.csv": "6fbc422c576b64e0f15c26fe473fa8522a2b93edac6c80cfbe0d54d987ac4b7f"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "3e37de4c0c2cc97b6119998fc6189b7256963f077d62992311c77f26c994ddea",
+    "site/public/data/hero-state.json": "54ee3d460f58a79a683a631d14ca99d2b6bae95083a468c98bdd273fa287b320",
     "site/public/data/market-history.json": "86762b5779d52038cdc6df085b91b82009d7a7fa1af648e79ef6b87f37043a2c",
     "site/public/data/summary.json": "e98f2370285e845bcf40bfd9d935978fb8b1daa93810d4fad7780d9e2240ad6c"
   },
-  "reducer_counts": {},
+  "reducer_counts": {
+    "FAILED_TX": 1
+  },
   "schema_version": 1,
-  "signature_count": 4,
+  "signature_count": 1,
   "signatures": [
-    "3RC3g5tcGzvbEryfPCgnS6UMgZX7HYjagBSXrqVk4hokgtZ5TPgemQu9hFbLnMsqq2aYyCpuYgVaW9vw35jxmL8r",
-    "3ES3Hf1GcKUHoNwH4YhW1KHezmPvJw53BBPYSWQmtnFy4sgrzr5G5c3e178TKL63XBBWLRtvUJLzL6qc6z1o48by",
-    "2PQTKGa9a4Nj338731oQg2crBGdXSN4L4FzJ3NHcG19AfmF1ZhXpaKLKpExvq8GREhAeaoTeVM3DzRoNdZhQyNkk",
-    "gax6GwWsm9DtDLBLW73T9uaXXpkuG2Dn4Dr8sCBHeHKXKNQJNytkKYNDZYVaMNATrhMKQu2dSH6kYaXWnn2SUe4"
+    "2sxnGfuFEqudTuUH6HcXqp8BkTtqAT3ctxLvHaEqopTcF9t7VCXnnRdsXpWwYEs526DJaCx1rzDtZqcuNhXrcxxL"
   ],
-  "snapshot_received_at": "2026-12-07T17:30:39.366Z"
+  "snapshot_received_at": "2026-12-07T18:00:35.787Z"
 }
