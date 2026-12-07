@@ -16,12 +16,12 @@
     "public_mint_proceeds_sol": 14850.0
   },
   "market": {
-    "secondary_sales": 19824,
-    "secondary_volume_sol": 35727.426237475,
+    "secondary_sales": 19825,
+    "secondary_volume_sol": 35727.926237475,
     "unique_buyers": 5476,
     "heroes_ever_sold": 8410,
-    "guild_saga_royalties_sol": 1742.16,
-    "mint_plus_royalties_sol": 16592.16
+    "guild_saga_royalties_sol": 1742.19,
+    "mint_plus_royalties_sol": 16592.19
   },
   "floor": {
     "floor_sol": 0.08,
