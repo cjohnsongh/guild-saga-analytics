@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "kpis": {
     "floor_sol": 0.08,
-    "listed_count": 425
+    "listed_count": 424
   },
   "history": [
     {
@@ -10311,6 +10311,12 @@
       "snapshot_date": "2026-12-06",
       "floor_sol": 0.08,
       "listed_count": 425,
+      "source": "magic_eden_snapshot"
+    },
+    {
+      "snapshot_date": "2026-12-07",
+      "floor_sol": 0.08,
+      "listed_count": 424,
       "source": "magic_eden_snapshot"
     }
   ]
