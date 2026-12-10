@@ -1,22 +1,25 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "3b6ca8f8fc59215a3cba6d3efd89cb41b2f0ac9b2c18be7687893bb2d9d2f58f",
+    "data/state/checkpoints.json": "eb392548c6bb638eff2bee9cf7c9f2b3da2405c4bc20ff7778faee04aa7a7ff3",
     "data/state/hero_deltas.csv": "58f9b18fa4a7fd0d1037819c5e5fe0a6fd6c586ed4a11b1d64057a545ea7931c",
     "data/state/hero_event_cursors.csv": "39edb819870e5ad912183840d6acbd435288b7dfb706750b34f25ff4e9153aaf",
     "data/state/market_live_sales.csv": "bab0868f3c1886d4c2ae87023435c6fe4b31e93a2a71d6daa77bb97f47f5e000",
-    "data/state/webhook_processed_events.csv": "430624474fa1e05ae258a57ea5a29418a49f94ea45bec414f17f130ad44f2d19"
+    "data/state/webhook_processed_events.csv": "8ad0c1d1d5f3fd378ec985d4e1a3874606eeaf8ae9559e0f667c443814c8892a"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "59fb123d9e91537d96a8dcd318893805f25b97acc38a828a871aa9e20fd496db",
+    "site/public/data/hero-state.json": "0d70f1a784ec577976fa5deb4b783ed0cc2a140e2db52c9a0270ba288ff472b1",
     "site/public/data/market-history.json": "264cde2005007172c70d61a446c1f330bfbe2d645d474ae7a8b1534d3d7c53c7",
     "site/public/data/summary.json": "0238702ffcb33a6fdf4c8750522e12b19db09a24b607512b308d2db0287bd8f7"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 4,
   "signatures": [
-    "5vNkuZTE24nH2fiTwGc7rr3VPxhjqGTdi22itWQV3RWyx5pq3JfB4AjVmoAUiWdPhDPJoJd2wJvhFi9ELT6g861"
+    "36Nb1vJV69a2eEg3xNkEtf5UoCK2o3v6JEDP9aiYFbZ5EA2uMrJctrQThTY8KtbW645A9t38KQ32SncSJokhwQ5G",
+    "4DfMr9XRnPrPygBhdB4ZjtfmMTiStQNskgCdKpAsAuMAqP1XW5GR18hv2D4WcwStVVKXUf3p8cV6g6KpxJxWHUSW",
+    "65btTXJTj6jhAYhn7kH3gsrbayHtP3WqC5g3f8Ttown5UWqi7ua1o5HmrjrmxJCChdCvamVr1ZxYURepMDXepzex",
+    "rW7im6vxPiexuQ94fN3e8qXe3SFH2RPGT283g3Tscwp5PLihV6UTq21eJdjqgu5HppCkkxEjz7k6h21g4MXpgjM"
   ],
-  "snapshot_received_at": "2026-12-10T19:01:22.772Z"
+  "snapshot_received_at": "2026-12-10T20:31:24.668Z"
 }
