@@ -1,12 +1,12 @@
 {
   "as_of": "2026-12-11",
   "kpis": {
-    "secondary_sales": 19825,
-    "secondary_volume_sol": 35727.926237475,
+    "secondary_sales": 19826,
+    "secondary_volume_sol": 35728.426237475,
     "unique_buyers": 5476,
     "heroes_ever_sold": 8410,
-    "guild_saga_royalties_sol": 1742.19,
-    "mint_plus_royalties_sol": 16592.19
+    "guild_saga_royalties_sol": 1742.21,
+    "mint_plus_royalties_sol": 16592.21
   },
   "monthly_activity": [
     {
@@ -359,9 +359,9 @@
     },
     {
       "month": "2026-12-01",
-      "sales": 3,
-      "volume_sol": 0.75,
-      "royalties_sol": 0.04
+      "sales": 4,
+      "volume_sol": 1.25,
+      "royalties_sol": 0.07
     }
   ],
   "first_resale_timing": [
