@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T02:01:23.553000Z",
+  "as_of": "2026-12-12T03:01:27.868000Z",
   "kpis": {
     "active_supply": 9820,
     "beneficial_holders": 1948,
@@ -57,12 +57,12 @@
     {
       "order": 1,
       "bucket": "Active 0–7d",
-      "heroes": 794
+      "heroes": 784
     },
     {
       "order": 2,
       "bucket": "Idle 8–30d",
-      "heroes": 337
+      "heroes": 347
     },
     {
       "order": 3,
