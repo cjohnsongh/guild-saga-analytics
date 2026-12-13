@@ -1,42 +1,31 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "bed7f1d0ac15882d56f9d93933cfef1b0111d90c12dd155b90da5cebbf7fdc47",
+    "data/state/checkpoints.json": "41fe03aebf9c0f97191781e873bd70e40a3cd035033b399067281f55869397ba",
     "data/state/hero_deltas.csv": "df2fc80bc0a1c4482aca31c73f979498e40707c958363a8ffde4cbe26b6a49ee",
     "data/state/hero_event_cursors.csv": "d9f79161b125de09ce7c37f93de6484c492e10a2d7a2f9f450dad0522d040e7c",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "47ebc3b18689174674f6da8aafd96030787d495150555ef77c6255cda7ede6b0"
+    "data/state/webhook_processed_events.csv": "18d51f0c51958a434ff75f9feb4cd5c8351d4df8a7384a80f32d2b48fd033070"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "d301c47dccc49c757063510019cafb8b4d84c8067b1c1d9d3bbb53f3e461650e",
+    "site/public/data/hero-state.json": "7f37bb4ad61e9d70afaf134e0619a9bdb5dbdc0a86dc057f645a4b9d6da6213c",
     "site/public/data/market-history.json": "8fead2ce6bb2bf0da7a4dff5242a8c15711939e848ab513403115d84541597f1",
     "site/public/data/summary.json": "733895d84700374101d6e7f5fc84d6120062f9fb639208ccf861519b8122724e"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 21,
+  "signature_count": 10,
   "signatures": [
-    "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"
+    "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"
   ],
-  "snapshot_received_at": "2026-12-13T07:31:25.330Z"
+  "snapshot_received_at": "2026-12-13T08:01:22.588Z"
 }
