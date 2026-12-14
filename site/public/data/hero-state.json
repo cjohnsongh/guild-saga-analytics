@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-14T02:30:46.361000Z",
+  "as_of": "2026-12-14T03:00:50.225000Z",
   "kpis": {
     "active_supply": 9820,
-    "beneficial_holders": 1948,
+    "beneficial_holders": 1952,
     "staked_heroes": 5851,
     "staked_supply_pct": 59.6,
     "quest_active_30d": 1128,
@@ -13,15 +13,15 @@
     {
       "order": 1,
       "tier": "1-4",
-      "holder_count": 1580,
-      "hero_supply": 2651,
+      "holder_count": 1585,
+      "hero_supply": 2656,
       "supply_pct": 27.0
     },
     {
       "order": 2,
       "tier": "5-14",
-      "holder_count": 271,
-      "hero_supply": 1877,
+      "holder_count": 270,
+      "hero_supply": 1872,
       "supply_pct": 19.1
     },
     {
