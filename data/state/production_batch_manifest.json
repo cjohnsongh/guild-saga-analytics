@@ -1,24 +1,22 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "65fbbe99ce2cc82356647ac61570ec550bfe4c3844cf98e48d600169dd4760d6",
+    "data/state/checkpoints.json": "195181f6d0a678998fe86d77b8792280e43674b65739949bf79003156dc62236",
     "data/state/hero_deltas.csv": "df2fc80bc0a1c4482aca31c73f979498e40707c958363a8ffde4cbe26b6a49ee",
     "data/state/hero_event_cursors.csv": "d9f79161b125de09ce7c37f93de6484c492e10a2d7a2f9f450dad0522d040e7c",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "a1cf51522d7161ee57fe58f2b6ab12054e7a5a10a5243794d2ad6d4b47964bfc"
+    "data/state/webhook_processed_events.csv": "f6d3edb483d1058b6037295ef3b9e1b46b4659e912d2dfac4d54433077f67035"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "6c6743ad13a34853530c3ae111b966be58c29a331a626c032ca4e1ecbeab0b35",
+    "site/public/data/hero-state.json": "f93c0111b85737977a8ca02263e0d405ce22722b077001652fbcd3ac78f7333a",
     "site/public/data/market-history.json": "862555cfe397baba3573b23b01918b3417fe175101c44fe7c58348bbc9624bbe",
-    "site/public/data/summary.json": "12d59f83fdba473d62f6567548c50b35dfecc12a14124f288dedaa036f32577b"
+    "site/public/data/summary.json": "a8d4ccbbb012c072552bfc185f04ac02d9b735178ac6475a1f13855debcc2a06"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 3,
+  "signature_count": 1,
   "signatures": [
-    "2hABBY1qT6Uvr8PHWLkWTKSv48rkKfKZuZpWCACBhKMUbxEZjANPTwHsLAVddvrDoFKhhqFPXkMbpvkVYCwn6BcS",
-    "3gfoDntBYFkmwHgq55HjzF76PoHUv3eVvGXu4BXDyfhMmosHr7KaboXBiJnPv7G2Vyad9s7C5jwZMCyEkj9PzDTn",
-    "2WFmNKf4gECdmkS5BB45TqRbigMXvwxtcK3ZB6eZfzpygczXhndZSiMVxoJmd54LTfbQ8xtutbYmv5aNXHGskPpL"
+    "fh2mweLrQcVwrbcqPZJpJoPtNdcAStmJhsPoXNZT56JKzLc5DETAeaxTu2JoYiREr7URp4GwGxv65SvYdXUcfZ2"
   ],
-  "snapshot_received_at": "2026-12-14T00:00:45.783Z"
+  "snapshot_received_at": "2026-12-14T02:30:46.361Z"
 }
