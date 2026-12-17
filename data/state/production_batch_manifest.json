@@ -1,25 +1,22 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "f9a4897bb305282d71ff2dff2743db3a362dcc0f8d4bf63a976d1d045cd651af",
+    "data/state/checkpoints.json": "9a0a11238d4ab6e9f190380ac4e7eebd4cc863221029061639240d24dcf1f0b9",
     "data/state/hero_deltas.csv": "125dce0ea7c6d8282e568c347661da2598f9a8d84ff66e91b1e39289bf5e6fa8",
     "data/state/hero_event_cursors.csv": "5de4f1a7fe5e7d310c7c2b4ddd356668640715beffde5d2ddb5c143fc9b8310b",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "f79dbec087641d120506dbaca5ca7ae8c83abbee6bed84600ca3dd8dc25934b5"
+    "data/state/webhook_processed_events.csv": "3d9e9a4d0af0194296d31b1fd08c9d7ee524cd48d9cffaed16155af30ccf6633"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "8388a5e17d560eeaa54f8c2bb26ef45dfccc6aad460d1befdd1e0a60bd9000a9",
+    "site/public/data/hero-state.json": "71fdee2c8bcf70864cd70b149d5b963f55974af7da3e8cab13d5ea7c7bb93364",
     "site/public/data/market-history.json": "467ad7468dcc57eda559d1cc298e161cd4a3026d3b9dbc418f644e4782e464a3",
     "site/public/data/summary.json": "0104559968c16eba8f55b37c43c264c2b0ec907b145f1e3a41c20055f64ebc90"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 4,
+  "signature_count": 1,
   "signatures": [
-    "2EfLF1mbtJw4L1KTuxst8Q4CLqKmbm4T6gsz5Gw8pZXJm8Nxbowcvr8XwrvJqYX7paPWfSkmogQxiZzWLwDKBnj7",
-    "5q4Rkm6ZJ7k4zDioByLSq8CZyBv2xC9E7xyMhxehdaYkyvv3de88p8XfQuvy3mDMfiUb1XQDabZbqULCgfBEohUF",
-    "4zhRqFrGXSbEyktGxZf3DLcRpWxQTjFmirBprzZxSuH5S9JDTurSbPFsMDhECfjAWxQtJT3C3HKRWyp8NoCwFbSd",
-    "3rf98Mq6DEtwXGrebL3zkSWBFegJv7RD8vRSkMtYdRnkkgm7abUbgLDCBSi3coQ8AFETrmsAoNkNFryUvP93igm6"
+    "2bdQPa4tUz67UbCfAZ6RwgFvKVqaR8Numy7dFhX6Zs18gYWVTLTqtR2o14NA17GEWvzLYNaVRUHCnHNsArKE44Fg"
   ],
-  "snapshot_received_at": "2026-12-17T21:00:54.915Z"
+  "snapshot_received_at": "2026-12-17T21:30:45.699Z"
 }
