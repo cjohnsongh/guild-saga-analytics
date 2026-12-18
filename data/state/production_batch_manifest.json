@@ -1,22 +1,25 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "55935fb86beabd86c3079bc02dece6ffe095ff6270a526f4fadc605dba1587d4",
+    "data/state/checkpoints.json": "3d03b934a0ae52b1e0e9add84a3dbd3801bbd52634c9a087141f5d2cacf32ed0",
     "data/state/hero_deltas.csv": "61a31abf6bae8175c140ddd59e9b0b8c918a479f7f8b11fbe606bee684ad4f3e",
     "data/state/hero_event_cursors.csv": "5de4f1a7fe5e7d310c7c2b4ddd356668640715beffde5d2ddb5c143fc9b8310b",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "51bfdd3e8810eb1d0f69a20f97363474f8903382b3b431fcd8b3bccfac143bf3"
+    "data/state/webhook_processed_events.csv": "624b7bc47fcd08c9a071b9be96ff5cc0119164b2c5297a06ebe33f620e6a5b44"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "f4e539c0af1875c2583401ae55ef26e3f30293685f463d0938d408eebeacfeae",
+    "site/public/data/hero-state.json": "ec797ca34474045626afd80c10eea1e27e337a5bedee617d1ec46af910b32fed",
     "site/public/data/market-history.json": "7c15be7364ee7afb34b17a18f6c4afd9053eceeb25dd11fa84aa36847bb5d371",
     "site/public/data/summary.json": "0104559968c16eba8f55b37c43c264c2b0ec907b145f1e3a41c20055f64ebc90"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 4,
   "signatures": [
-    "4sWkhUtuwwwrYBksSkPjg32zzdK69Tk9zPbSPhopfR9WrEKDokoUcwDAkk6uwnD9v5kRtYxWvRCYe5Zymr4PXXRk"
+    "2sWw2UDfgo65NNY9nd88DqS6xyA2FMDeMv5DV3SwyKyrWtxNYKb18tEU5HetYzh2NTcFLbk9EKvugWovsKor8rSH",
+    "DWF15ds4YtdxVmmDXQTHwL8JyYYb4Q6rTHYRhoRyCWNckAy4mCGAJfEKZemkzztkDjbPfifrPZ2TzUjAV52sjvw",
+    "2tMxrJZ5b3yu1hKCe9Vqz1t7SK3cHrx2mVXxEhsyQyqMPBMWzfd7TMcTPTUtohAcKie8GH5j1vUnaamxqivZ9Db4",
+    "5NZSC3LXkNHqkeQzgmjLRHWVG41jKSAmqH8xuJALksb2xsHpiAu5HL6ug44rfgrzZUm1ptVyZWHZLNBuA9kuik5J"
   ],
-  "snapshot_received_at": "2026-12-18T14:00:45.239Z"
+  "snapshot_received_at": "2026-12-18T16:00:51.393Z"
 }
