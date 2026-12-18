@@ -1,25 +1,22 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "661fa16bcaa29f3a5b3077983d54d24f9f89744fe4b26bc3b3fed0af1be7a998",
+    "data/state/checkpoints.json": "ddd325fe7cd643dd0deaace15de4b64eb151be5d44e06a3855b49bff01935160",
     "data/state/hero_deltas.csv": "61a31abf6bae8175c140ddd59e9b0b8c918a479f7f8b11fbe606bee684ad4f3e",
     "data/state/hero_event_cursors.csv": "5de4f1a7fe5e7d310c7c2b4ddd356668640715beffde5d2ddb5c143fc9b8310b",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "9bac43ebf24bc452cd8bbf32e81499b22c7e9b791e2bbd85bdecfafb549d2e54"
+    "data/state/webhook_processed_events.csv": "bdfacde83624d88916dc737457f82c03e26b5f77e9aea965e12814ae0bfd9273"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "f651b3870d68905ba2e6b0816b537e78bb0f4b93e1918b05582f2d7b85608fb5",
+    "site/public/data/hero-state.json": "cf7d16506b602c1ec7c0a3d3b02c8ce1bf0fbd6597e20e12c785e22538859c98",
     "site/public/data/market-history.json": "7c15be7364ee7afb34b17a18f6c4afd9053eceeb25dd11fa84aa36847bb5d371",
     "site/public/data/summary.json": "0104559968c16eba8f55b37c43c264c2b0ec907b145f1e3a41c20055f64ebc90"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 4,
+  "signature_count": 1,
   "signatures": [
-    "4LH7gkkk9hAXNrA9TATogKwEKd6EvtMr7SKuW3YkkTJSvZSjspxw114oKVHD1VhHnS2Cm9rYqhSu5ZXeisWH3g5m",
-    "27rAvRim6sJfbstQM7svTmjXXz1SqfMm2niyvzJKwbaSvimNk5Q4BT7qD7cnsJfrwdbbj2nxN1yNtL76ZoM28my3",
-    "5P4Fph9UBYrxZvbscDAiHeCUm2zaeNxJ8xqv5pG2MmTfk2E5qpxk9V98719gce69QsXaoJLyJobZfsRxpkapfgkN",
-    "4diYbuk2BPTxygUgDTnTmuHz4mL7XWuSoTWAQ17ucKhbMtjPB5fzdQTm7J1JjCTQhjkZ6agu3LMnhSafEBXCX4oH"
+    "2noYjiReEUJ5Rf4scd4v1u9fHdgWDyyQWdTdvktnXhoGZB9oybE1jWdz2cGVCxGH1TH9yrsVuypdp4ymuPdJaVpt"
   ],
-  "snapshot_received_at": "2026-12-18T06:30:51.753Z"
+  "snapshot_received_at": "2026-12-18T08:31:03.668Z"
 }
