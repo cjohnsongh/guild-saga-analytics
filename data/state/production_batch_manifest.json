@@ -1,22 +1,25 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "b488c6c47e9ccfe404f2bd12d9f39c705c264f572c76d882c849f7bbee12da2c",
+    "data/state/checkpoints.json": "ec29b2c257b0a2ab0252d276b834d83c128ad8cc5eda8b8d3ee3b5684a5905c6",
     "data/state/hero_deltas.csv": "61a31abf6bae8175c140ddd59e9b0b8c918a479f7f8b11fbe606bee684ad4f3e",
     "data/state/hero_event_cursors.csv": "5de4f1a7fe5e7d310c7c2b4ddd356668640715beffde5d2ddb5c143fc9b8310b",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "b620d57f69ea6b1a3164444f3e9dcf712accd51df2d4dd4da3b765c346f3d4b2"
+    "data/state/webhook_processed_events.csv": "fccb8d966674b0638b7d84e4c5d34eb9327487baed72fb1d924163e7b762145c"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "c8d3cace189d02b38806cf25ec12c74fea4cfbcb41fefbbc0c16c022187b7d1d",
+    "site/public/data/hero-state.json": "73fdd0cbdfd338b8c36b1b54a97c790ec1e95dc7171bde99942c467f5e3f7784",
     "site/public/data/market-history.json": "13371dad29064ca0d58cb00af2f1e7c833fa7948f6b90a400a0f9ab9dc3856de",
     "site/public/data/summary.json": "0104559968c16eba8f55b37c43c264c2b0ec907b145f1e3a41c20055f64ebc90"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 4,
   "signatures": [
-    "2KthLfV3pDXoryT8TdKPrWm1V525KC55ep28TvXagz7ScMMPJmUrRnNn5QbJhT4aak8d15RkFXVhR2qS5n2RVTMK"
+    "2Txyc9urrqfc4qqgs547TggqWc7qLxyhWBJcya14ich1PQxGx7j3FukeYxhSm3Es5kxoPQzMuVjDSK4nxhpp5b8w",
+    "48ndGpw7La2fDkEqAMHAzrMztS3tLHgUVq1s5ApFiLLhq7CxYcUs6GiGpXdAR6YAAfygugJN2YVV2uUmgEwFSYnp",
+    "2mZSVZKAYqocSCjveZGCnNA57hq5xuMJCTynn8u5nd4nMfjf2NBNPyZuve74Auc8juxpJHiExBgV8JWZZy5wCHm",
+    "5Mv11kg41CWVkA9g2L6A4FZrJzk4qQ5bcLtDxqb7hQ9YqUH7oz7qDmUeLH1tAimoqJ3AWQDXtrdsib6CByf2TFUG"
   ],
-  "snapshot_received_at": "2026-12-19T04:30:50.412Z"
+  "snapshot_received_at": "2026-12-19T08:01:01.824Z"
 }
