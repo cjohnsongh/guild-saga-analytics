@@ -1,25 +1,22 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "bd10790d188664e452666899bd4de91c4993c3505c990e0b07fd7778583640bf",
+    "data/state/checkpoints.json": "17bb0491c31fef2cf72243363be598635ea20a65188a2c56d26dbd3bac0a16f1",
     "data/state/hero_deltas.csv": "2af8eb1a3616029e8de859916aae419f02b03f107ccf053bbe0bb5db1da3e35f",
     "data/state/hero_event_cursors.csv": "18f2043f631c9d01a327a5f0b61659e7c46d51c3406c09e58f00cdbe9d2d60a9",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "3ef87737c6134a18dfb1026a514407df8052028540230538cb3698dd64177912"
+    "data/state/webhook_processed_events.csv": "d93ab44cbf87eac5d45e9b559b80c8d2a148acfcf4196a8ea4741260ca0eb398"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "4e0e9d2724253c26028c53f5a8de5e101fe967f6452d350e837741af0f9591f8",
+    "site/public/data/hero-state.json": "4fba9a86e8ef2cd603fbba88a66c364311c3a59a68f20d002ef841a414834bce",
     "site/public/data/market-history.json": "ebc1e37256eac5df2932d3d2b9aeec81fe7ed171d91d5f29a0ebceaa33af62af",
     "site/public/data/summary.json": "a1a164f15fb37abb61b69716d40de880d4b3a4b2ef57cddba10750b496d56909"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 4,
+  "signature_count": 1,
   "signatures": [
-    "2UFHuUowo3W4mSa8MGqobnsVJSo8daWFqoHRErBzTt7gJNwGfkLx11hAkczf37dRykpMJSPm6G2HgLYfsaoTN4S4",
-    "4xsJp7WpYffXJPK4T6tN65CUggEHQzhHW8gx8DgWzNHeTuYQ1xeJHBog3FX4e5pccLAkbNowGoPBCzmiCnhwiCE3",
-    "98fS2dj8kKtoAnjeyWVntrbCBCRdjQrPr5QgwyzaRCm4zhJai69XmvFLtdVA2yYnwhzyGtkMqgjTxUXLYKA3fdf",
-    "42FkwpDCU3Qv2XEY6ynt8RvrqKisQH4cje5yARgzsCYyyEDkNfDhnJRVGbMd7hUAYGDBHgjzWPrJ39RaDsMMc7R9"
+    "3f8hYEkcYs2KQsno4a6egUYRPqLbpubBVU5Kjac12TsoHDtFu83TRy8F4zNC1peXz567CN9EWzK2e5N8VbJX6SWi"
   ],
-  "snapshot_received_at": "2026-12-20T02:00:29.374Z"
+  "snapshot_received_at": "2026-12-20T04:30:30.022Z"
 }
