@@ -1,22 +1,25 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "9d38dc3ea708a691c9cdaf4d11b7d7dd2f3d54b4c3625091711c72a7541b9400",
+    "data/state/checkpoints.json": "bd10790d188664e452666899bd4de91c4993c3505c990e0b07fd7778583640bf",
     "data/state/hero_deltas.csv": "2af8eb1a3616029e8de859916aae419f02b03f107ccf053bbe0bb5db1da3e35f",
     "data/state/hero_event_cursors.csv": "18f2043f631c9d01a327a5f0b61659e7c46d51c3406c09e58f00cdbe9d2d60a9",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "3a483afef8657e9f02f7e93de7f95dec912672e27133da0ba450c030e3bf7be6"
+    "data/state/webhook_processed_events.csv": "3ef87737c6134a18dfb1026a514407df8052028540230538cb3698dd64177912"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "0fd868bb5b9547858cac587e093ed6bac97200286583dd3e3b1ce736f25b914e",
+    "site/public/data/hero-state.json": "4e0e9d2724253c26028c53f5a8de5e101fe967f6452d350e837741af0f9591f8",
     "site/public/data/market-history.json": "ebc1e37256eac5df2932d3d2b9aeec81fe7ed171d91d5f29a0ebceaa33af62af",
     "site/public/data/summary.json": "a1a164f15fb37abb61b69716d40de880d4b3a4b2ef57cddba10750b496d56909"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 4,
   "signatures": [
-    "3JtjcU5CAUjdbwyBYLuxhJUP8K33h1waM6ZDc2Zxi75ijixigmSZeJ3WjqYPfZgdyJXW9fky36oaAj3WNC6iBj83"
+    "2UFHuUowo3W4mSa8MGqobnsVJSo8daWFqoHRErBzTt7gJNwGfkLx11hAkczf37dRykpMJSPm6G2HgLYfsaoTN4S4",
+    "4xsJp7WpYffXJPK4T6tN65CUggEHQzhHW8gx8DgWzNHeTuYQ1xeJHBog3FX4e5pccLAkbNowGoPBCzmiCnhwiCE3",
+    "98fS2dj8kKtoAnjeyWVntrbCBCRdjQrPr5QgwyzaRCm4zhJai69XmvFLtdVA2yYnwhzyGtkMqgjTxUXLYKA3fdf",
+    "42FkwpDCU3Qv2XEY6ynt8RvrqKisQH4cje5yARgzsCYyyEDkNfDhnJRVGbMd7hUAYGDBHgjzWPrJ39RaDsMMc7R9"
   ],
-  "snapshot_received_at": "2026-12-20T01:30:25.152Z"
+  "snapshot_received_at": "2026-12-20T02:00:29.374Z"
 }
