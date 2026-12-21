@@ -1,24 +1,23 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "8da778e0996884c22e0fc64df278d5b44911d64908240205ab9c4d32e3caa3ed",
+    "data/state/checkpoints.json": "bb0b612414e8f0081191bd4c85ab60e6a824370cddded16c6b62dfabad9b5008",
     "data/state/hero_deltas.csv": "2af8eb1a3616029e8de859916aae419f02b03f107ccf053bbe0bb5db1da3e35f",
     "data/state/hero_event_cursors.csv": "18f2043f631c9d01a327a5f0b61659e7c46d51c3406c09e58f00cdbe9d2d60a9",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "d4fbfb1984766e563c57d272090cd137221a3fad519fbfdd3ed6f9280a0e3cf6"
+    "data/state/webhook_processed_events.csv": "dbcab6687938be03697f2ad71b99dd852127ef26750f93535e8ff3797de3722f"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "e7719cf965d4cae6e47854fddc08af7b5a4390d1178678732db0a863d91eda3f",
+    "site/public/data/hero-state.json": "26e906a9c746a87f9361eb2f3758f61ee6ef7e3167e7c5aa527a480eb2391808",
     "site/public/data/market-history.json": "8d5892548ca0ec1abd98a8bc5d67946507aab92d275b3a0f8017a563e304f4a9",
     "site/public/data/summary.json": "a1a164f15fb37abb61b69716d40de880d4b3a4b2ef57cddba10750b496d56909"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 3,
+  "signature_count": 2,
   "signatures": [
-    "2SS8MWdHikqkq8hUVCgK7f3moj1QRTUpvRiezaCFch5FhQacoQkLmKAeS1aiQ6Q36sJbLMJaswfiNMSBEA6p92yY",
-    "2bNqmNsHCfHkiWg7kdhUgg9fHfSXW8dHm1RFGT4yeF75YrFtbJbwRiA9WA7wiYRPBbXzPihjZyh9D7TZxQDDsVHh",
-    "3wqFddTVWhQbTatmM5GHvG7ofzGzXeiBaAtyZsHfnqFizECAr1NzDcQ2QJ1RzVFo77g14LHDzLmSWteNUjmZye7u"
+    "2ymcps7birPLm1Uq1Xaqz8WHxuvNjctCqL5aJuLdbRi5NAzptgsvo7kDsHpqntBYQEdWTjsFDY97LHDBJJvCvqeJ",
+    "5xkXPGZc8KFGpye6rNAsaxdn6D4vuvMCcnFysrQUu5cBxzCLKRAqdC5Vx5xEXr6Vio3uH3yhAyprqP7zEZnazfhA"
   ],
-  "snapshot_received_at": "2026-12-21T12:30:29.822Z"
+  "snapshot_received_at": "2026-12-21T15:00:25.552Z"
 }
