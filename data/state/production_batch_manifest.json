@@ -1,24 +1,23 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "b24f85c1ec4e2986f497e7e9dae82226b567c1f271f9c6ae9da24047237b4283",
+    "data/state/checkpoints.json": "12016ff7c3d55754c262c2e82d84eab08d844b49a0bdaa26bb0a4b3029a30f72",
     "data/state/hero_deltas.csv": "de351c3077c5bbcf0e05f423419deaac19017af1b6967da21f4780d703b59eef",
     "data/state/hero_event_cursors.csv": "007f06a1c6008c47f1b602039d71d916e56aa44b2a7c06a79b29a61d728d5e7b",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "d18b45590a36181934067a87bb6bb481235b40a9bc2eeeb33f317f509c9351a4"
+    "data/state/webhook_processed_events.csv": "61f778ccfe9247e73b41e97439817d11f953d26f6f5cd6d914b3a8b323467acc"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "d59bde88bf80011d664aabbcb9a61868c2dd1004ff2db7d2c8fe3dd2d5da41ec",
+    "site/public/data/hero-state.json": "b92175e74d9689640b6a2eb96bb23544558af2bdcc9c7786d21e2120a88c2bf2",
     "site/public/data/market-history.json": "f9d819d660c0a2047c29c1d0b716b59c3b1cabb18486a53427c79db45176e059",
     "site/public/data/summary.json": "dd056de9cab8975b7bd498c9636d7c5864857adedd04cb3865808ebc56f676c2"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 3,
+  "signature_count": 2,
   "signatures": [
-    "RUXBoRsLWL869gZQ3a6Qp6HMEukT4TVx4BFdaXq3nwfwL4HFpztYRTU72wW7bUDvodBeUh6mZet9aTcgcqwdcXC",
-    "5n9sum5rHu8z683pbYTH5f4P9khTgjX54bYh8smjnYZ9C3F6XgWx835vK38sWVRVbwYCgGvhzgSAJCU7q2vNgY9F",
-    "2nim5NExSRq872n9n2bBbzN9Nev7aUViYwQLJ4By8DePzaq3yz3TMTWyD6PuTrvrAbFsysKUM1bLTv89z6St2zBG"
+    "5E3CcsCwkCda5w34SLeA11c65HRknmtFWy8UQnc1CATVooqM2X3GqgDdgryueGcrd4qBo4AdxFM9nuKHSKPjyZnq",
+    "3odfq9YYYsQ63Uow46LZpvR98xex1Jwy5bteXkXrFtRJviUFPv5r3MZYVisb3Z8QvhwWGhzVM8o49nA9PRd6GUhB"
   ],
-  "snapshot_received_at": "2026-12-22T01:30:35.993Z"
+  "snapshot_received_at": "2026-12-22T02:30:25.287Z"
 }
