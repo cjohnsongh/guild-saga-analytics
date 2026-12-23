@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-23T04:00:26.291000Z",
+  "as_of": "2026-12-23T06:00:28.101000Z",
   "kpis": {
     "active_supply": 9820,
     "beneficial_holders": 1953,
     "staked_heroes": 5854,
     "staked_supply_pct": 59.6,
-    "quest_active_30d": 1150,
+    "quest_active_30d": 1146,
     "quest_limbo_1y": 3818,
     "burned": 180
   },
@@ -62,12 +62,12 @@
     {
       "order": 2,
       "bucket": "Idle 8–30d",
-      "heroes": 799
+      "heroes": 795
     },
     {
       "order": 3,
       "bucket": "Idle 31–90d",
-      "heroes": 330
+      "heroes": 334
     },
     {
       "order": 4,
