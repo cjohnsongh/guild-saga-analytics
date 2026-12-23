@@ -1,22 +1,25 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "87bb1a01073a5ae6ef2492c76ebf8bf6bd67bc0688a003a56f65106d280e4325",
+    "data/state/checkpoints.json": "b99a0d17f8d8fb1ac9bf6634af68ff621506e6333ce5ade8e08fec4f23bc03fb",
     "data/state/hero_deltas.csv": "d921d2e1374aea28ee1b838e3b04463df0f2ab1d5cbb53640a2bc192b885136f",
     "data/state/hero_event_cursors.csv": "007f06a1c6008c47f1b602039d71d916e56aa44b2a7c06a79b29a61d728d5e7b",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "c1a877363af61d97c79bc0e6bee1cd1f690769924165cc2e9b30e30cac65b4ac"
+    "data/state/webhook_processed_events.csv": "f2260a46a0e689a39eea3077e1c3849124857003ba7e0c6725a2108c3cc99f7e"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "e1d215a3e7b98cc9b7e80d3e31913a907128d489189888d0194d31f66f550787",
+    "site/public/data/hero-state.json": "30879d400c0d26c8068db0b6fc124b3eda4c67de47574740706d6cd3a257ef6b",
     "site/public/data/market-history.json": "5ec5030feb6de32352673bd9e034747760a1d3dd96379cbcb0da1aee6b5dbdc9",
     "site/public/data/summary.json": "d312819835f3244f5d930d790c9cd9b56a865184d9b423ea85d00d3464ee3350"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 4,
   "signatures": [
-    "2gC78tjmABqf9mJB8XVV8knvrPa5CEd6Y1HXTFUcgBqpSeLVARu7etEFCiu75cGT2HBp5mBE7LU5dxNYwUia2Ltx"
+    "2TmLown5HpUwjmE4SK1podNo1zC3iznGnZBnPb7sJY6xVZAZ5BfYx7W9PSkP9LmsGVPzLKoS3BUecPMJDHNrmXN6",
+    "2ZqJ6h3K33QzZ2MeHAZwcMM49mRrPWYihps8J1APQ4mM1Mi9QagB1Rb2uYD8RySJofF5dUGDh7q1RgiRpN1F8rsW",
+    "3EfiGvB5cXNVmEJX6HJPcYLZDKZ4F4JQvWZBBr2ccu5hybKxxTCYdkXy94AEGJG5V1hBofr9xrkV8N9KrNYq4U3h",
+    "n64AhvaJJyc3tDpk49moJJ3n51TjgfALP1YJ2Ve5zuASErxzG9KQJSDY1uG7DVK9pBbATQAFRs4ZoVhjZJGVscd"
   ],
-  "snapshot_received_at": "2026-12-23T06:00:28.101Z"
+  "snapshot_received_at": "2026-12-23T07:00:30.055Z"
 }
