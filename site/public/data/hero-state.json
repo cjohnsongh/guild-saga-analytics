@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-24T20:30:30.979000Z",
+  "as_of": "2026-12-24T21:00:35.784000Z",
   "kpis": {
     "active_supply": 9820,
     "beneficial_holders": 1953,
-    "staked_heroes": 5854,
+    "staked_heroes": 5857,
     "staked_supply_pct": 59.6,
     "quest_active_30d": 1146,
-    "quest_limbo_1y": 3818,
+    "quest_limbo_1y": 3821,
     "burned": 180
   },
   "holder_distribution": [
@@ -87,7 +87,7 @@
     {
       "order": 7,
       "bucket": "Never quested",
-      "heroes": 95
+      "heroes": 98
     }
   ],
   "burn_history": [
