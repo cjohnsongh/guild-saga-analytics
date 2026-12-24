@@ -1,25 +1,22 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "fdb6ebc17546bc2d5b3555bc38ecf2a60806d16cd5317a1564a7791a745f3479",
+    "data/state/checkpoints.json": "3564878e1a3d10d6fce45a7ebc73472ea886bef7703d62d14064a48a1ea9cbac",
     "data/state/hero_deltas.csv": "5808919d1e2d4e38b627a88168e218d6a4957f6d63f1ed72d295abc6ccb02578",
     "data/state/hero_event_cursors.csv": "2b72cf7310c870ab02734bd4c80b1661541720e4400efed4c53543576372b3e5",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "409d5fdff26d7d03a61fe6ae5dde06185e8a75b42156604145b0abe258c1a79f"
+    "data/state/webhook_processed_events.csv": "6759cd02869aeb11e3bceff845e05dbbf7e3288c03818fd9fcb9398388d20dee"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "75094fb6e3fb81d2041467062f4412e80df4fee238539188d632febb361a4d3d",
+    "site/public/data/hero-state.json": "e2b641adeabe766ec8b6c8e3d339c3b3329ad74f99fdc4aa970a03b09e87082f",
     "site/public/data/market-history.json": "acd1317c526f98ce888d80aa900d40d45b928c3b88bb404ff35b018c3c737201",
     "site/public/data/summary.json": "551f49783ad68e1ba4ae1392ba5b305963b73fb758ed4c3889ddb856a792af99"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 4,
+  "signature_count": 1,
   "signatures": [
-    "zZhqaYwW4tXkQKobYFZiC4nTTDLTso8FpBVUECdU5H4s79ihGdQ9PqdDs3Y4E1B17HSZoZYWt8mPVqD6hp8f2Ro",
-    "5AJG3nhpHwWuBd2eNQczFHxMJFmCtikrsP7FrxiBr3DA7VeDe5ups36oNgbf5j9aaWRjhzYWwxY8mAZUQFH2gLdA",
-    "HyVfBhy9wBWeCNiCGpBf59cwwRuyu49sJmChFohB3E72D6Sm2YvQTShFFb46FD2rkmUgZDaqi1dnY6gBz2ZKwtw",
-    "3BGSomCDgEWocPqvaxhzi3uDrAQXx9k6v34YEyzgDiSzuvtV5uPz4sY7tDAKShzAHeE5eB5BfDFYWqtAo1U61y9j"
+    "58YdTTLAWCagBdCDApFbMFqzq4xVPdawDpkV8e7iLueVgPHGMJJYydVXS47pMit6TK5avM7mMJbcg69mPTq187Re"
   ],
-  "snapshot_received_at": "2026-12-24T22:30:30.248Z"
+  "snapshot_received_at": "2026-12-24T23:31:27.610Z"
 }
