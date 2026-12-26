@@ -1,25 +1,22 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "623880e717f47b9093491c5a9c5e51b991b232af0115e0e20bce767611f2db1c",
+    "data/state/checkpoints.json": "4da94f93366373119391ac432a0ba759649e2e03f97d58960349c7b66964d779",
     "data/state/hero_deltas.csv": "773a6beffd92cd18c8191057ca27ad29bab30cbb036ef35cbfd80a7398330aa6",
     "data/state/hero_event_cursors.csv": "2b72cf7310c870ab02734bd4c80b1661541720e4400efed4c53543576372b3e5",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "13d6c862a3f0043032e27288463b7110883e3a38b1c2d0999470f495c8a81db2"
+    "data/state/webhook_processed_events.csv": "b13cc5e76b6bb75034e807e0c3f946401694de8ff0836edec4d23d1a7f607424"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "17f81af1c2a4efc71ff799377a8e506f1e8fbd4503985dcf62e7224b9fe93e65",
+    "site/public/data/hero-state.json": "50361473eef2f8fedff8cbb412e12bb104e1d9b26cec0c2a4296b4a2cad5a9a5",
     "site/public/data/market-history.json": "c33bffdb449b754c6e7c4911cdad9fa7b834e79b03b18bf009f77a018ad92a04",
     "site/public/data/summary.json": "0ff9ef5553e27df5d6012184f67056cf0026e6908cd1855ef5a9e76a603db4ef"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 4,
+  "signature_count": 1,
   "signatures": [
-    "56m9PJBvrrPKYk3dtVVfz9HNzZE3Wk1timZoZ1Feh4oS1BQQRaLAGggFbAS5QqGjoG7dbMUZ2UQXG2FqW5BVCmMP",
-    "v938ynz5fnvFQg6ULwb9hWZMprvsRHjdRBpdXW8z9HS1R8MGsnXwyteafL3uaKVkbaNWA5eoiFjFdkihDvpgmp8",
-    "5Tik7ZswoDKtPmyocwUv9QTf54RN51BLTEAM1RwT2uG7QG6XosFAUSbPrVeKMj4scTeM5CVeF6u6smw6aFHPFFaC",
-    "G9SzWsQpzQidDGP8xNcYALrR2A4Xu4jP5V1y1zUewDy6rgSXXx53vxFZTiYuuXSwPMQ8DnCHnKcVFeu1WSwS9Wn"
+    "51nQ4rXyToaSaPHYF7UsTWpHBq4j5fP5PSMDjADSFbQ1Vi1bnsGeSy29WiYwR1by7csXUQnJ4hMg78tNR95BxCpT"
   ],
-  "snapshot_received_at": "2026-12-26T16:00:45.234Z"
+  "snapshot_received_at": "2026-12-26T16:30:46.729Z"
 }
