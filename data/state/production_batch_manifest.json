@@ -1,22 +1,28 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "b55d5a022bc19e68961f5cfbb1736a6d1fd9a09eb9ca6bab7ac136a0c803245a",
+    "data/state/checkpoints.json": "ac74e50209cfbd598ab1715ae38a4efb09c88b09b8a48b1b4ab03e8062dbaf1e",
     "data/state/hero_deltas.csv": "773a6beffd92cd18c8191057ca27ad29bab30cbb036ef35cbfd80a7398330aa6",
     "data/state/hero_event_cursors.csv": "2b72cf7310c870ab02734bd4c80b1661541720e4400efed4c53543576372b3e5",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "ff9b55b466a04683d68972a0ddefbc732a16271beec542d12928f1ff9cce21d8"
+    "data/state/webhook_processed_events.csv": "bc31ecad6465f6988519ab0be72331978c644bfaa7ddc7ec28a10b7a240a7a74"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "e4104b467a2ea2b38522357b6c0a92d4bea1213c3299edc000618f4abe66a8a9",
+    "site/public/data/hero-state.json": "97be6290c957a6f7bb8e05796c5ef58940b1a59ae2a1651e8f7a16d6bd6c673f",
     "site/public/data/market-history.json": "c3d6c80bc7f2bcd437c5d350bcea3b50a42a1d24610367ae58cd444997e94ea0",
     "site/public/data/summary.json": "0ff9ef5553e27df5d6012184f67056cf0026e6908cd1855ef5a9e76a603db4ef"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 7,
   "signatures": [
-    "378wsBbrzvdqh2Ft2YJENxqcjosLD1D7n9uwY2w5EUYonKHfDEnpMepUBMKBcEfHwVRmPcPLnCraCrznkpg6wMA"
+    "4GcxqNAr7cZXtHqQKtZ3s33fR56wJyMR7XF4rwRWLhNkXKSrUwEMov75Bye91YvdcPoB7AAh4Ya4vFXfWSoVBy2U",
+    "66iK8MmuavqZNLW1gH7aW7oPxo2QDsqA6PA7yo9qSHJfRscnep2MQuG6SALmURxyiqAtwSmQvuHefpqg8d7CRqoj",
+    "3wE7QqZLZcHkdCNo2hgC4ePSF9CZpZZ8kQL6V2dXWPaupfzL6kmHKuJRgBWi5GQQisQYpgxfixXoVVAKe81C5553",
+    "3g624JLvMUQzFsvfmQQo22k9AiLBLSC1rntJzqp1F5DG7nkKHruMVk8qt61Wq38MDCji9eUkc3BJox74At1yuFvm",
+    "K3dKdK9adAH9S8CXYgmuEArTWd6K3BWknHPjWxFnhqeuRXvXL4fJJmRZriUnS1v52pNSdFCJMcYxMUc6jqnqoUe",
+    "2DiRygd9ocNmHVThWEG2xdaKXMUoMLnqa3xgFfkwxziUSvToLoFiuy3DHVi14ym1FZUtZPSCuYUedgoPi1NMK9Ag",
+    "5KgCfULuPKV48g9FoyPqkw2XJnWMpiJikCb9CTNrFkS2PhtW5TFranAnAZbSxzxHg6KSU8jJqEzjEVFA6oZJ1voX"
   ],
-  "snapshot_received_at": "2026-12-27T01:30:50.696Z"
+  "snapshot_received_at": "2026-12-27T05:00:37.626Z"
 }
