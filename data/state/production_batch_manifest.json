@@ -1,22 +1,23 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "876aff83db2142ece69d1ce94e00939ad989a3841d0c12e424dc6504d4bd52aa",
+    "data/state/checkpoints.json": "edba3bc7289f810dfbe1d11f4dbca4e4192fc2935e2992b68a1e07447c627bf0",
     "data/state/hero_deltas.csv": "773a6beffd92cd18c8191057ca27ad29bab30cbb036ef35cbfd80a7398330aa6",
     "data/state/hero_event_cursors.csv": "2b72cf7310c870ab02734bd4c80b1661541720e4400efed4c53543576372b3e5",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "781a1df10b28d3f4f8ea7c11259f751fe3d3c910624ca2e02501365fc49b6cdd"
+    "data/state/webhook_processed_events.csv": "ada3e2e3cd40cb94e8b594c0f5f3cc151803b6298079c361b9c9d2152d845ac2"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "175e911ea58c5aaf2d6ad5215040da2543863b1fb30471b2cedafe164e86cc90",
+    "site/public/data/hero-state.json": "0e216173b5e955599c55130c6724fdd305525561cfb98d6f7015edb6ae24f7cf",
     "site/public/data/market-history.json": "c3d6c80bc7f2bcd437c5d350bcea3b50a42a1d24610367ae58cd444997e94ea0",
     "site/public/data/summary.json": "0ff9ef5553e27df5d6012184f67056cf0026e6908cd1855ef5a9e76a603db4ef"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 2,
   "signatures": [
-    "3oy9RXxPnZvEXjQmUfPwupxinp53zW15MXtwxKTZ6a2oFFEeEFHv6S6ocdsZGVtXKu5vZSbmnv4HyZ4oqLhioCNw"
+    "2pES9uCp34LoSEH4mBekgjhtmejo4EKRh6XLHJmHNzDWGVt73FCiGzWJkaSrj7GSobLEW45RpKrbe3gC9FfFwR1N",
+    "2BYK1QNJMWvqr3yiYmAQ9sAQYUDHkfeGui9LBxeiufquobZy7aKKGpvjn2jcqTQDWmKPBCpt97smKPzoCZyQQa99"
   ],
-  "snapshot_received_at": "2026-12-27T14:00:44.879Z"
+  "snapshot_received_at": "2026-12-27T17:00:37.734Z"
 }
