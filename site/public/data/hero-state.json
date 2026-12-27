@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-27T21:30:46.177000Z",
+  "as_of": "2026-12-27T23:31:46.069000Z",
   "kpis": {
     "active_supply": 9820,
     "beneficial_holders": 1953,
-    "staked_heroes": 5857,
+    "staked_heroes": 5848,
     "staked_supply_pct": 59.6,
     "quest_active_30d": 941,
-    "quest_limbo_1y": 3818,
+    "quest_limbo_1y": 3809,
     "burned": 180
   },
   "holder_distribution": [
@@ -82,7 +82,7 @@
     {
       "order": 6,
       "bucket": "Idle 1+ year",
-      "heroes": 3723
+      "heroes": 3714
     },
     {
       "order": 7,
