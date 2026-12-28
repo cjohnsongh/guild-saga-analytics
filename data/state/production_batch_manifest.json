@@ -1,23 +1,25 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "9f3997051c97c4949cdd54b7ca50d6e3088d3dcf543c2103e8b053008b97ba74",
-    "data/state/hero_deltas.csv": "b8bb0be3abf897cc5b56480fefab02d477d639c8cdbc1cf995394cb8459787db",
+    "data/state/checkpoints.json": "c0d35aa9fae6d4f3b1d12ddf7173fd3059c8942d05c3a3cab0b873f8e7e09bfe",
+    "data/state/hero_deltas.csv": "f3423d7ce635decfffd1f5861fe4f7776859a7e97a47c60a0b2d40b0af9bed90",
     "data/state/hero_event_cursors.csv": "5b22552206edadebb5224c01584d4ef065f382639ee842cd7f4516a5b0467a8d",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "5bd605994910d6051823d82d4b80a91f36e9cc908fcabb282894471edb1682fc"
+    "data/state/webhook_processed_events.csv": "8ef30bf7f02b6794d643a85b9fe28bf59b002b6e5a13bb0f0e2245a7d27f40c5"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "f6bb44ae20fe20037ff6bed0229245b44513bcb3c1e2de456f75b37273f440ec",
+    "site/public/data/hero-state.json": "752a4cd30176dcf17223d4380e2bc352047a65a563caf18541823d589869fbab",
     "site/public/data/market-history.json": "32405cac4c3a231dc842ba1048c2862908e1b7b12a213167a5f25b497e2e57cb",
     "site/public/data/summary.json": "7317313c868019dba4f3c068bf1d911f62b83d5bd619719d7ad6760303a9828b"
   },
-  "reducer_counts": {},
+  "reducer_counts": {
+    "QUEST_HERO_UPDATES": 175,
+    "WORLD_QUEST_RESTART": 1
+  },
   "schema_version": 1,
-  "signature_count": 2,
+  "signature_count": 1,
   "signatures": [
-    "3ubv4H4hNpD3LnCLU7tXcQuPFSxwwXYMaEfrKYfUKBectvFiiBr6BB8sRN3JQrcwrxGDyv8dyjpY6vx1TFBdp6cN",
-    "4TsFH29BFwUNba154eqEYdXXgu5YQnxazrGa632qKWZXc5SqrreEE1CMmVtf81xEg6pBLWXjQZ7kc1fLZNppZKzC"
+    "3Jn1UvjmvSZkKBMSeDwtmbH1TMTNyxuWHUHFGfEEdw7PCzkz2Kf6ST4uA2XzytrmHgWENEn9qhmuLQKvJsTLCavw"
   ],
-  "snapshot_received_at": "2026-12-28T02:00:52.075Z"
+  "snapshot_received_at": "2026-12-28T08:30:41.846Z"
 }
