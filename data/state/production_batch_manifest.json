@@ -1,24 +1,23 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "97af781750d7775efaf6486a33dbbe65e139d68266f26367d101dce5b80cb651",
+    "data/state/checkpoints.json": "415ee0b2fcc48181993f3d19e93ae4deaff6095566d7eeee7aa82d2d6bc0c803",
     "data/state/hero_deltas.csv": "e8eed036c510384b1d491193c71e739269ce4b67dca34b6740481dec0b58b12e",
     "data/state/hero_event_cursors.csv": "5b22552206edadebb5224c01584d4ef065f382639ee842cd7f4516a5b0467a8d",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "dfe96b380af7f871cacda4dad60b0d28f48b2c1f7558603efdf9700821bcca2c"
+    "data/state/webhook_processed_events.csv": "ecd4049a4a01da55e24011d6f35e759500388b96c1b8ba550d0ae56a6dfd22eb"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "0df2cfb2dde4c33a437cea2ea2e8db8d19ad7b71ce5eacbfe283da70aa03a07d",
+    "site/public/data/hero-state.json": "9a3bed47977243c5337ea452a4bd293bbca7564cb68169e0c00f9cb21add678c",
     "site/public/data/market-history.json": "144362f981c07189593eb656657bdbd829c259951d8d031b04032abded66b386",
     "site/public/data/summary.json": "7317313c868019dba4f3c068bf1d911f62b83d5bd619719d7ad6760303a9828b"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 3,
+  "signature_count": 2,
   "signatures": [
-    "V53dcmrFUqxBgu2pWxGYgtbahnnfBHkpZ9RUbLhcDGX5WKWKV5AWyRG2FSvS7ECtEv3EYVV5zr2G4Raa6H9ks18",
-    "4qa81mL829fLbd8sChLRkN7eC6VxF1zuodvgjB9PbePZMmNh4ZcpSommC5zbPUcZoeTM1K8qgqxPq31LHNHp6BfF",
-    "2A8MCRLk2GhsjiF3VUJfhk3hsz8j4et3A8GdW7HMU42Gn7kru3dqr2cZorhXCMkXW3qa4vvTAeoEaVwFkjE1QrBe"
+    "PFAG3xWFGxA55GTRBnapTeN3SfFoRaWwih8wzU92tScSzL6WHREVSpp6NjYwsQugFu8p7hardHipYXDJsMzpWaC",
+    "2TmB7BF31xpFzy2rJWPEFri6XGycUWRiExS15pjECXwig8diViFMn1ZD7EJ9aMABTajZ9HJonEmwmpZxjd4oy6NE"
   ],
-  "snapshot_received_at": "2026-12-29T18:30:47.032Z"
+  "snapshot_received_at": "2026-12-29T19:00:47.483Z"
 }
