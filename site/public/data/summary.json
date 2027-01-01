@@ -1,13 +1,13 @@
 {
   "cutover_date": "2026-08-26",
   "hero": {
-    "active_supply": 9820,
-    "beneficial_holders": 1953,
+    "active_supply": 9818,
+    "beneficial_holders": 1952,
     "staked_heroes": 5848,
     "staked_supply_pct": 59.6,
     "quest_active_30d": 860,
     "quest_limbo_1y": 3809,
-    "burned": 180
+    "burned": 182
   },
   "launch": {
     "public_mint_supply": 9900,
