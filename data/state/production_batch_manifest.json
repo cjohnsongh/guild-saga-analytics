@@ -1,25 +1,22 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "1a5c502cc04c25e0fe3a8b10639f84f491c484a2faf7ddd10009bec8d4006ae0",
+    "data/state/checkpoints.json": "8328e305b8edc3dc8748cd8d0d5a3fc8816f8476d1a66456947ec0fd5d599f2b",
     "data/state/hero_deltas.csv": "be48f7739b1a0e8e900e844884e07bbdead5fb06fdd51b33a7ac8c7988e04954",
     "data/state/hero_event_cursors.csv": "a8af9032741df5eaa58516aebbe40900471f6f222234ff4965d98e1dc266bc85",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "a36dac03268807cdff3846f8be991019e7b0248065dcaf5541737a4ee1a6d2d1"
+    "data/state/webhook_processed_events.csv": "f956135517e39fdfbb9d29244162717604bc74e2aad8212c1745c28dce0c65ec"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "2e974610cfa293659b93e2963e7a9a62b4b6b41116f1c8a3c3cc9ac83e3aafa0",
+    "site/public/data/hero-state.json": "a5020130a313334d82d92242eb5f12cd3ab272a3433dec97688f08e836ba2572",
     "site/public/data/market-history.json": "aa011427431f95dc17407d48d5a23a16e9118e1b164bc4a0dd5e604cc0d9b053",
     "site/public/data/summary.json": "9634aa2ac414d0f9b66b12138dc80dbbfb586ee1a5df30aea0e42f8ccaec8de1"
   },
   "reducer_counts": {},
   "schema_version": 1,
-  "signature_count": 4,
+  "signature_count": 1,
   "signatures": [
-    "4MfDCkNLfRzrHFKX4GtEFg1oEG4BebuXZKWre1qNH71zxdorxRt4bzxca1igFLXbURnngQ82VC95DoP6zdF9D411",
-    "39RpUguMzDwH914KtKbuWP8ZPTiVj1jppuQEeWBW1etS9xJNofLT584PprYCZmVLU3WgsPnFc9gaaSJ6PQ7au1ZY",
-    "5dX66oXbE82tq3oaJxCnWykRsyYtdHSMvMb4sHK2j6AmC8u6PYHnTZhXUHeR1HbKAgL4v6Z7eSzz3J8jPEh7bEFN",
-    "2B2Ku46pBEhR9kTtBZrSVqPTvUbJtEwbC6AEzEM4WnN6Gnhq7hyojHYhGuVwPt8uuS87EFqiomtyHCgs82wcG29B"
+    "5HshHXFaBuj9GxRGgePWRpXxESL4XsoLDtUnkqr2NE448dXDn59SvfZU2A4Kgr8W1UjGe6Xu887e5ES2467KQkkA"
   ],
-  "snapshot_received_at": "2027-01-01T21:00:55.113Z"
+  "snapshot_received_at": "2027-01-01T23:30:58.630Z"
 }
