@@ -1,22 +1,28 @@
 {
   "activation_boundary_utc": "2026-08-29T01:58:29.082Z",
   "canonical_hashes": {
-    "data/state/checkpoints.json": "afe050ee967e51890f166cc10be2bf0d86008148f9a66ee89dc03b4c117b4a4c",
+    "data/state/checkpoints.json": "d549b7f521a9348e7413f73b4ec0ed59a806e20be737c6b78d96288f09af7364",
     "data/state/hero_deltas.csv": "53ad9f2b6b201263095c03f0388fc1b9aab534c81daf4e92075d49c03b4edc1c",
     "data/state/hero_event_cursors.csv": "5b22552206edadebb5224c01584d4ef065f382639ee842cd7f4516a5b0467a8d",
     "data/state/market_live_sales.csv": "012a3ef35fd33e3cbec70b54680f7e743410704af62199c335c5d9cd3ac81e1f",
-    "data/state/webhook_processed_events.csv": "83b9f2ffb13a916e3d3ba0e3adcccf1ae420bc4afac02d49b641da2c4fa312d1"
+    "data/state/webhook_processed_events.csv": "e62d2d308bdec144b40da0a342c347c716c24be272e45c6d1bd2699e109c7304"
   },
   "public_json_hashes": {
-    "site/public/data/hero-state.json": "abf0202ca8d40153f4876b9d1a81c596d5edd9c0a30d52d21b3952415c2cb0b5",
+    "site/public/data/hero-state.json": "d48b5c451d637f57f9272e5ea526458f5715d96a5ee7a77f653e45dd4ed669f1",
     "site/public/data/market-history.json": "aa011427431f95dc17407d48d5a23a16e9118e1b164bc4a0dd5e604cc0d9b053",
     "site/public/data/summary.json": "e6e0e6d7a421237dc13a4965dfef7540d89ef9b92fadce5a3b7b8438ab1876c5"
   },
-  "reducer_counts": {},
+  "reducer_counts": {
+    "FAILED_TX": 1
+  },
   "schema_version": 1,
-  "signature_count": 1,
+  "signature_count": 5,
   "signatures": [
-    "4RwkaP84yUsVMaqL9jTgQ37NxdXvqwhVAEVKXpNY1xzyMpVcNfFdHZpthnR7MrEnJYjFdHoz5VDT7S1vonT92YGR"
+    "4SMsUEuB5MvwQw7DmijKTYB4Gg5gXfdaNPHiLrrpQUH9pCkvaC6E7vsuzfBNXuWFBwkmH33Pw7QtAhgC4f43e9zr",
+    "5kyt7BvLG1KhnzNjtYudYV9Uwrs4ophYmc5GHgD5Vb6pRLLoNAzCVATPXxqoNiJN6P9WPD2tkUgTRNZMh6w9KwPZ",
+    "4eDPKG5tfdk78M41CYiaqNZe1fJ3jeya1R3jeWEhHW5hsaX1MeriPiUKHnKmx4G8PKhSJwLDsieyhdQjAg3Y7wJw",
+    "3kH8FdJsJ9QHzoJDpc2hqKyvm3DC5rFKpfqWymaBW8SE2oX9gAU6rzMJLyQ1kDEy4Kmw5oS26A8oWjRxaiAn7vVb",
+    "3hTb6BdRNVvPS5YPPGxdrsdLLb5DmY59HyDs85Qr9NiHN9UCxo4fubky32aAxaxdj14ALmx7GvvmqcCNzeLi52YE"
   ],
-  "snapshot_received_at": "2027-01-01T01:01:15.218Z"
+  "snapshot_received_at": "2027-01-01T02:01:11.475Z"
 }
